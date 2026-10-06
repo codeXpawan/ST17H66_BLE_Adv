@@ -1,0 +1,832 @@
+Dependencies for Project 'simpleBlePeripheral', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARM_v5
+F (.\main.c)(0x6A79AB8A)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\misc\jump_function.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\components\ble\controller\ll_sleep.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll_common.h)(0x615293B2)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+I (..\..\..\components\ble\controller\rf_phy_driver.h)(0x62551142)
+I (..\..\..\components\ble\controller\ll_hw_drv.h)(0x615293E4)
+I (..\..\..\components\inc\version.h)(0x625541F0)
+I (..\..\..\components\driver\flash\flash.h)(0x61519856)
+I (..\..\..\components\driver\watchdog\watchdog.h)(0x61519856)
+I (..\..\..\components\libraries\fs\fs.h)(0x61519856)
+I (..\..\..\components\driver\adc\adc.h)(0x6243EC9A)
+F (..\..\..\components\driver\uart\uart.c)(0x6A7C3F20)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\uart.o --omf_browse .\objects\uart.crf --depend .\objects\uart.d)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\string.h)(0x5E8E5C66)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+I (..\..\..\misc\jump_function.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\components\ble\controller\ll_sleep.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll_common.h)(0x615293B2)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+F (..\..\..\components\driver\clock\clock.c)(0x625513AE)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\clock.o --omf_browse .\objects\clock.crf --depend .\objects\clock.d)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\inc\global_config.h)(0x615294DE)
+I (..\..\..\components\ble\controller\rf_phy_driver.h)(0x62551142)
+I (..\..\..\components\ble\controller\ll_hw_drv.h)(0x615293E4)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\misc\jump_function.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_sleep.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll_common.h)(0x615293B2)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\inc\version.h)(0x625541F0)
+F (..\..\..\components\driver\gpio\gpio.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\gpio.o --omf_browse .\objects\gpio.crf --depend .\objects\gpio.d)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\string.h)(0x5E8E5C66)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+I (..\..\..\misc\jump_function.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\components\ble\controller\ll_sleep.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll_common.h)(0x615293B2)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+F (..\..\..\components\driver\timer\timer.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\timer.o --omf_browse .\objects\timer.crf --depend .\objects\timer.d)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\misc\jump_function.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\components\ble\controller\ll_sleep.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll_common.h)(0x615293B2)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+F (..\..\..\components\driver\watchdog\watchdog.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\watchdog.o --omf_browse .\objects\watchdog.crf --depend .\objects\watchdog.d)
+I (..\..\..\components\driver\watchdog\watchdog.h)(0x61519856)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\misc\jump_function.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\components\ble\controller\ll_sleep.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll_common.h)(0x615293B2)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+F (..\..\..\components\driver\pwrmgr\pwrmgr.c)(0x6255367A)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\pwrmgr.o --omf_browse .\objects\pwrmgr.crf --depend .\objects\pwrmgr.d)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\ble\controller\ll_sleep.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\components\ble\controller\ll_common.h)(0x615293B2)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\string.h)(0x5E8E5C66)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\misc\jump_function.h)(0x61519856)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\driver\flash\flash.h)(0x61519856)
+I (..\..\..\components\inc\version.h)(0x625541F0)
+I (..\..\..\components\ble\controller\rf_phy_driver.h)(0x62551142)
+I (..\..\..\components\ble\controller\ll_hw_drv.h)(0x615293E4)
+F (..\..\..\components\driver\log\my_printf.c)(0x614060F8)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\my_printf.o --omf_browse .\objects\my_printf.crf --depend .\objects\my_printf.d)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdarg.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\string.h)(0x5E8E5C66)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+F (..\..\..\components\driver\key\key.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\key.o --omf_browse .\objects\key.crf --depend .\objects\key.d)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\driver\key\key.h)(0x6A6C3D68)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+F (..\..\..\components\driver\pwm\pwm.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\pwm.o --omf_browse .\objects\pwm.crf --depend .\objects\pwm.d)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\driver\pwm\pwm.h)(0x61519856)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+F (..\..\..\components\osal\snv\osal_snv.c)(0x61519C52)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\osal_snv.o --omf_browse .\objects\osal_snv.crf --depend .\objects\osal_snv.d)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (..\..\..\components\osal\include\osal.h)(0x614060F8)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\driver\flash\flash.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\inc\version.h)(0x625541F0)
+I (..\..\..\components\osal\include\osal_snv.h)(0x614060F8)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\libraries\fs\fs.h)(0x61519856)
+F (..\..\..\components\driver\flash\flash.c)(0x61519994)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\flash.o --omf_browse .\objects\flash.crf --depend .\objects\flash.d)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\string.h)(0x5E8E5C66)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\driver\flash\flash.h)(0x61519856)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\inc\version.h)(0x625541F0)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+F (..\..\..\components\driver\led_light\led_light.c)(0x617FBF00)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\led_light.o --omf_browse .\objects\led_light.crf --depend .\objects\led_light.d)
+I (..\..\..\components\driver\led_light\led_light.h)(0x617FBF00)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\pwm\pwm.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+F (..\..\..\components\libraries\fs\fs.c)(0x6A742492)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\fs.o --omf_browse .\objects\fs.crf --depend .\objects\fs.d)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\osal\include\osal.h)(0x614060F8)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\libraries\fs\fs.h)(0x61519856)
+I (..\..\..\components\driver\flash\flash.h)(0x61519856)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\inc\version.h)(0x625541F0)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+F (..\..\..\components\libraries\fs\fs.h)(0x61519856)()
+F (..\..\..\components\driver\adc\adc.c)(0x6A69C892)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\adc.o --omf_browse .\objects\adc.crf --depend .\objects\adc.d)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\string.h)(0x5E8E5C66)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\driver\adc\adc.h)(0x6243EC9A)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\misc\jump_function.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\components\ble\controller\ll_sleep.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll_common.h)(0x615293B2)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\inc\version.h)(0x625541F0)
+I (..\..\..\components\ble\controller\rf_phy_driver.h)(0x62551142)
+I (..\..\..\components\ble\controller\ll_hw_drv.h)(0x615293E4)
+F (..\..\..\components\profiles\Roles\central.c)(0x61519856)()
+F (..\..\..\components\profiles\Roles\gap.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\gap.o --omf_browse .\objects\gap.crf --depend .\objects\gap.d)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\ble\include\gap.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\sm.h)(0x61519856)
+F (..\..\..\components\profiles\Roles\gapbondmgr.c)(0x61519856)()
+F (..\..\..\components\profiles\Roles\gapgattserver.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\gapgattserver.o --omf_browse .\objects\gapgattserver.crf --depend .\objects\gapgattserver.d)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\gap.h)(0x61519856)
+I (..\..\..\components\ble\include\sm.h)(0x61519856)
+I (..\..\..\components\ble\host\gapgattserver.h)(0x61519856)
+I (..\..\..\components\ble\include\att.h)(0x61519856)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\ble\include\gatt.h)(0x61519856)
+I (..\..\..\components\ble\include\gatt_uuid.h)(0x61519856)
+I (..\..\..\components\ble\host\gattservapp.h)(0x61529426)
+F (..\..\..\components\profiles\Roles\peripheral.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\peripheral.o --omf_browse .\objects\peripheral.crf --depend .\objects\peripheral.d)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\hci\hci_tl.h)(0x61519856)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\components\ble\hci\hci_data.h)(0x61519856)
+I (..\..\..\components\ble\hci\hci_event.h)(0x61519856)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\ble\include\gap.h)(0x61519856)
+I (..\..\..\components\ble\include\sm.h)(0x61519856)
+I (..\..\..\components\ble\host\linkdb.h)(0x61519932)
+I (..\..\..\components\ble\include\att.h)(0x61519856)
+I (..\..\..\components\ble\include\gatt.h)(0x61519856)
+I (..\..\..\components\osal\include\osal_snv.h)(0x614060F8)
+I (..\..\..\components\profiles\Roles\peripheral.h)(0x61519856)
+I (..\..\..\components\profiles\Roles\gapbondmgr.h)(0x61519856)
+F (..\..\..\components\profiles\GATT\gattservapp.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\gattservapp.o --omf_browse .\objects\gattservapp.crf --depend .\objects\gattservapp.d)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\ble\host\linkdb.h)(0x61519932)
+I (..\..\..\components\ble\include\gatt.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\att.h)(0x61519856)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\ble\include\gatt_uuid.h)(0x61519856)
+I (..\..\..\components\ble\host\gattservapp.h)(0x61529426)
+F (..\..\..\components\profiles\ota_app\ota_app_service.c)(0x6151A2B4)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\ota_app_service.o --omf_browse .\objects\ota_app_service.crf --depend .\objects\ota_app_service.d)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdio.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\string.h)(0x5E8E5C66)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\host\linkdb.h)(0x61519932)
+I (..\..\..\components\ble\include\att.h)(0x61519856)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\ble\include\gatt.h)(0x61519856)
+I (..\..\..\components\ble\include\gatt_uuid.h)(0x61519856)
+I (..\..\..\components\ble\host\gatt_profile_uuid.h)(0x61519856)
+I (..\..\..\components\Profiles\Roles\peripheral.h)(0x61519856)
+I (..\..\..\components\ble\host\gattservapp.h)(0x61529426)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\profiles\ota_app\ota_app_service.h)(0x61519856)
+I (..\..\..\components\inc\version.h)(0x625541F0)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+F (.\source\sbpProfile_ota.c)(0x6151A6E2)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\sbpprofile_ota.o --omf_browse .\objects\sbpprofile_ota.crf --depend .\objects\sbpprofile_ota.d)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\host\linkdb.h)(0x61519932)
+I (..\..\..\components\ble\include\att.h)(0x61519856)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\ble\include\gatt.h)(0x61519856)
+I (..\..\..\components\ble\include\gatt_uuid.h)(0x61519856)
+I (..\..\..\components\ble\host\gattservapp.h)(0x61529426)
+I (..\..\..\components\Profiles\Roles\gapbondmgr.h)(0x61519856)
+I (..\..\..\components\ble\include\gap.h)(0x61519856)
+I (..\..\..\components\ble\include\sm.h)(0x61519856)
+I (source\sbpProfile_ota.h)(0x6A6EDFEE)
+I (source\simpleBLEPeripheral.h)(0x6A7AA10C)
+I (..\..\..\components\driver\adc\adc.h)(0x6243EC9A)
+F (..\..\..\misc\jump_table.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\jump_table.o --omf_browse .\objects\jump_table.crf --depend .\objects\jump_table.d)
+I (..\..\..\misc\jump_function.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\components\ble\controller\ll_sleep.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll_common.h)(0x615293B2)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\inc\global_config.h)(0x615294DE)
+I (..\..\..\components\osal\include\OSAL_Tasks.h)(0x614060F8)
+I (..\..\..\components\ble\controller\rf_phy_driver.h)(0x62551142)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\ble\controller\ll_hw_drv.h)(0x615293E4)
+I (..\..\..\components\inc\version.h)(0x625541F0)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+F (..\..\..\lib\rf.lib)(0x6228B684)()
+F (..\..\..\lib\ble_host.lib)(0x6145A272)()
+F (.\source\OSAL_SimpleBLEPeripheral.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\osal_simplebleperipheral.o --omf_browse .\objects\osal_simplebleperipheral.crf --depend .\objects\osal_simplebleperipheral.d)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\osal\include\OSAL_Tasks.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\components\ble\hci\hci_tl.h)(0x61519856)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\ble\hci\hci_data.h)(0x61519856)
+I (..\..\..\components\ble\hci\hci_event.h)(0x61519856)
+I (..\..\..\components\osal\include\osal_cbTimer.h)(0x614060F8)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\ble\include\gap.h)(0x61519856)
+I (..\..\..\components\ble\include\sm.h)(0x61519856)
+I (..\..\..\components\ble\host\gapgattserver.h)(0x61519856)
+I (..\..\..\components\Profiles\Roles\gapbondmgr.h)(0x61519856)
+I (..\..\..\components\ble\include\gatt.h)(0x61519856)
+I (..\..\..\components\ble\include\att.h)(0x61519856)
+I (..\..\..\components\ble\host\gattservapp.h)(0x61529426)
+I (..\..\..\components\Profiles\Roles\peripheral.h)(0x61519856)
+I (source\simpleBLEPeripheral.h)(0x6A7AA10C)
+I (..\..\..\components\driver\adc\adc.h)(0x6243EC9A)
+I (source\halPeripheral.h)(0x61519856)
+I (..\..\..\components\driver\key\key.h)(0x6A6C3D68)
+F (.\source\simpleBLEPeripheral.c)(0x6AC5D4F4)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\simplebleperipheral.o --omf_browse .\objects\simplebleperipheral.crf --depend .\objects\simplebleperipheral.d)
+I (..\..\..\components\ble\include\bcomdef.h)(0x61519856)
+I (..\..\..\misc\rom_sym_def.h)(0x614060FA)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\driver\log\log.h)(0x61519856)
+I (..\..\..\components\driver\uart\uart.h)(0x6A7A9836)
+I (..\..\..\components\driver\gpio\gpio.h)(0x6A75B71C)
+I (..\..\..\components\inc\bus_dev.h)(0x61519856)
+I (..\..\..\components\inc\mcu.h)(0x61519856)
+I (..\..\..\components\arch\cm0\core_bumbee_m0.h)(0x6152940C)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)
+I (..\..\..\components\inc\mcu_phy_bumbee.h)(0x61519856)
+I (..\..\..\components\inc\error.h)(0x61519856)
+I (..\..\..\components\ble\controller\rf_phy_driver.h)(0x62551142)
+I (..\..\..\components\driver\clock\clock.h)(0x625539C0)
+I (..\..\..\components\ble\controller\ll_hw_drv.h)(0x615293E4)
+I (..\..\..\components\ble\controller\ll_def.h)(0x61519884)
+I (..\..\..\components\ble\controller\ll_buf.h)(0x615293C6)
+I (..\..\..\misc\jump_function.h)(0x61519856)
+I (..\..\..\components\ble\controller\ll_sleep.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\ble\controller\ll_common.h)(0x615293B2)
+I (..\..\..\components\ble\controller\ll.h)(0x615293D0)
+I (..\..\..\components\driver\timer\timer.h)(0x61519856)
+I (..\..\..\components\ble\include\hci.h)(0x61519856)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\ble\include\l2cap.h)(0x6152943E)
+I (..\..\..\components\inc\version.h)(0x625541F0)
+I (..\..\..\components\inc\global_config.h)(0x615294DE)
+I (..\..\..\components\ble\include\gatt.h)(0x61519856)
+I (..\..\..\components\ble\include\att.h)(0x61519856)
+I (..\..\..\components\ble\host\gapgattserver.h)(0x61519856)
+I (..\..\..\components\ble\host\gattservapp.h)(0x61529426)
+I (..\..\..\components\Profiles\DevInfo\devinfoservice.h)(0x61519856)
+I (source\sbpProfile_ota.h)(0x6A6EDFEE)
+I (..\..\..\components\Profiles\ota_app\ota_app_service.h)(0x61519856)
+I (..\..\..\components\Profiles\Roles\peripheral.h)(0x61519856)
+I (..\..\..\components\Profiles\Roles\gapbondmgr.h)(0x61519856)
+I (..\..\..\components\ble\include\gap.h)(0x61519856)
+I (..\..\..\components\ble\include\sm.h)(0x61519856)
+I (..\..\..\components\driver\pwrmgr\pwrmgr.h)(0x61519856)
+I (source\simpleBLEPeripheral.h)(0x6A7AA10C)
+I (..\..\..\components\driver\adc\adc.h)(0x6243EC9A)
+I (..\..\..\components\ble\hci\hci_tl.h)(0x61519856)
+I (..\..\..\components\ble\hci\hci_data.h)(0x61519856)
+I (..\..\..\components\ble\hci\hci_event.h)(0x61519856)
+I (..\..\..\components\driver\flash\flash.h)(0x61519856)
+I (..\..\..\components\libraries\fs\fs.h)(0x61519856)
+F (.\source\SimpleBLEPeripheral_Main.c)(0x61519856)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\simplebleperipheral_main.o --omf_browse .\objects\simplebleperipheral_main.crf --depend .\objects\simplebleperipheral_main.d)
+I (..\..\..\components\osal\include\OSAL.h)(0x614060F8)
+I (..\..\..\components\osal\include\comdef.h)(0x614060F8)
+I (..\..\..\components\inc\types.h)(0x61519856)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdbool.h)(0x5E8E5C66)
+I (..\..\..\components\osal\include\OSAL_Memory.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_Timers.h)(0x6145A272)
+I (..\..\..\components\osal\include\OSAL_Tasks.h)(0x614060F8)
+I (..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x614060F8)
+I (..\..\..\components\osal\include\osal_snv.h)(0x614060F8)
+F (RTE/Device/ARMCM0/startup_ARMCM0.s)(0x612F8054)(--cpu Cortex-M0 --li -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include--pd "__UVISION_VERSION SETA 538" --pd "_RTE_ SETA 1" --pd "ARMCM0 SETA 1" --pd "_RTE_ SETA 1"--list .\listings\startup_armcm0.lst --xref -o .\objects\startup_armcm0.o --depend .\objects\startup_armcm0.d)
+F (RTE/Device/ARMCM0/system_ARMCM0.c)(0x614060FA)(--c99 -c --cpu Cortex-M0 -D__MICROLIB --li -g -O3 --apcs=interwork --split_sections -I ..\..\..\components\inc -I ..\..\..\components\ble\controller -I ..\..\..\components\osal\include -I ..\..\..\components\common -I ..\..\..\components\ble\include -I ..\..\..\components\ble\hci -I ..\..\..\components\ble\host -I ..\..\..\components\Profiles\ota_app -I ..\..\..\components\Profiles\DevInfo -I ..\..\..\components\Profiles\SimpleProfile -I ..\..\..\components\Profiles\Roles -I .\source -I ..\..\..\components\libraries\crc16 -I ..\..\..\components\driver\watchdog -I ..\..\..\components\driver\clock -I ..\..\..\components\arch\cm0 -I ..\..\..\components\driver\pwrmgr -I ..\..\..\components\driver\uart -I ..\..\..\components\driver\gpio -I ..\..\..\components\driver\timer -I ..\..\..\misc -I ..\..\..\components\driver\log -I ..\..\..\components\libraries\cliface -I ..\..\..\components\driver\key -I ..\..\..\components\driver\pwm -I ..\..\..\components\driver\flash -I ..\..\..\components\libraries\fs -I ..\..\..\components\driver\led_light -I ..\..\..\components\driver\adc -DADV_NCONN_CFG=0x01  -DADV_CONN_CFG=0x02  -DSCAN_CFG=0x04   -DINIT_CFG=0x08   -DBROADCASTER_CFG=0x01 -DOBSERVER_CFG=0x02  -DPERIPHERAL_CFG=0x04  -DCENTRAL_CFG=0x08-I.\RTE\_Target_1-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include-D__UVISION_VERSION="538" -D_RTE_ -DARMCM0 -D_RTE_ -DCFG_CP -DOSAL_CBTIMER_NUM_TASKS="1" -DMTU_SIZE="247" -DHOST_CONFIG="4" -DHCI_TL_NONE="1" -DENABLE_LOG_ROM_="0" -D_BUILD_FOR_DTM_="0" -DDEBUG_INFO="1" -DDBG_ROM_MAIN="0" -DAPP_CFG="0" -DOSALMEM_METRICS="0" -DPHY_MCU_TYPE="MCU_BUMBEE_M0" -DCFG_SLEEP_MODE="PWR_MODE_SLEEP" -DDEF_GAPBOND_MGR_ENABLE="0" -DUSE_FS="0" -DMAX_NUM_LL_CONN="1"-o .\objects\system_armcm0.o --omf_browse .\objects\system_armcm0.crf --depend .\objects\system_armcm0.d)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\ARMCM0.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h)(0x626F6A82)
+I (D:\Keil\App\Core\ARM\ARM_v5\include\stdint.h)(0x5E8E5C66)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F6A82)
+I (D:\Keil\App\Pack\ARM\CMSIS\5.9.0\Device\ARM\ARMCM0\Include\system_ARMCM0.h)(0x626F6A82)

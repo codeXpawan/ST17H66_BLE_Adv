@@ -1,0 +1,27 @@
+0 out of 1 target(s) converted
+
+Error: 1 error(s), 2 warning(s):
+
+Errors:
+
+	The target "Target 1" is configured to use Arm Compiler 5.
+
+	CMSIS csolution projects support Arm Compiler 6 only.
+
+	For details on how to manually migrate to AC6, see
+
+	https://developer.arm.com/documentation/100068/0621/Migrating-from-Arm-Compiler-5-to-Arm-Compiler-for-Embedded-6
+
+Warnings:
+
+	For target "Target 1" file 'D:/Keil/Projects/st17h66-OHS-tag/SDK/ST17H66_SDK_3.1.1.2/components/common' does not exists
+
+	The target "Target 1" is configured with following user commands which should be run manually:
+
+            After Build/Rebuild
+
+                fromelf.exe .\Objects\simpleBlePeripheral.axf --i32combined --output .\bin\simpleBlePeripheral.hex
+
+                fromelf -c -a -d -e -v -o simpleBlePeripheral.asm ./Objects/simpleBlePeripheral.axf
+
+

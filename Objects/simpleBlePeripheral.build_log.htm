@@ -1,0 +1,87 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: Pawan Shah, REPL, LIC=X96CK-ZH8B0-JJ66S-LBP7E-TF58P-3UIZ4
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.38.0.0
+Toolchain Path:  D:\Keil\App\Core\ARM\ARM_v5\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DARMCM1.DLL V1.19.6.0
+Target DLL:      UL2CM3.DLL V1.164.8.0
+Dialog DLL:      TARMCM1.DLL V1.14.6.0
+ 
+<h2>Project:</h2>
+D:\Keil\Projects\st17h66-OHS-tag\SDK\ST17H66_SDK_3.1.1.2\example\ble_peripheral\simpleBlePeripheral\simpleBlePeripheral.uvprojx
+Project File Date:  07/31/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil\App\Core\ARM\ARM_v5\Bin'
+Build target 'Target 1'
+compiling simpleBLEPeripheral.c...
+source\simpleBLEPeripheral.c(254): warning:  #1295-D: Deprecated declaration init_uart - give arg types
+  void init_uart();
+source\simpleBLEPeripheral.c(322): warning:  #177-D: variable "enable_update_request"  was declared but never referenced
+          uint8 enable_update_request			=	DEFAULT_ENABLE_UPDATE_REQUEST;
+source\simpleBLEPeripheral.c(330): warning:  #177-D: variable "desired_min_interval"  was declared but never referenced
+          uint16 desired_min_interval		=	DEFAULT_DESIRED_MIN_CONN_INTERVAL;
+source\simpleBLEPeripheral.c(331): warning:  #177-D: variable "desired_max_interval"  was declared but never referenced
+          uint16 desired_max_interval		=	DEFAULT_DESIRED_MAX_CONN_INTERVAL;
+source\simpleBLEPeripheral.c(332): warning:  #177-D: variable "desired_slave_latency"  was declared but never referenced
+          uint16 desired_slave_latency	=	DEFAULT_DESIRED_SLAVE_LATENCY;
+source\simpleBLEPeripheral.c(333): warning:  #177-D: variable "desired_conn_timeout"  was declared but never referenced
+          uint16 desired_conn_timeout		=	DEFAULT_DESIRED_CONN_TIMEOUT;
+source\simpleBLEPeripheral.c(401): warning:  #177-D: variable "OTA_Passward_AscII"  was declared but never referenced
+  	uint8	OTA_Passward_AscII[8]	=	{'R','G','B','L','i','g','h','t'};
+source\simpleBLEPeripheral.c(653): warning:  #546-D: transfer of control bypasses initialization of:
+            variable "random_num"  (declared at line 704)
+            variable "adv"  (declared at line 713)
+      switch ( newState )
+      ^
+source\simpleBLEPeripheral.c(1309): warning:  #1-D: last line of file ends without a newline
+  }
+source\simpleBLEPeripheral.c(277): warning:  #177-D: variable "simpleBLEPeripheral_SimpleProfileCBs"  was declared but never referenced
+  static simpleProfileCBs_t simpleBLEPeripheral_SimpleProfileCBs =
+source\simpleBLEPeripheral.c: 10 warnings, 0 errors
+linking...
+Program Size: Code=54366 RO-data=1914 RW-data=2160 ZI-data=11636  
+FromELF: creating hex file...
+After Build - User command #1: fromelf.exe .\Objects\simpleBlePeripheral.axf --i32combined --output .\bin\simpleBlePeripheral.hex
+After Build - User command #2: fromelf -c -a -d -e -v -o simpleBlePeripheral.asm ./Objects/simpleBlePeripheral.axf
+".\Objects\simpleBlePeripheral.axf" - 0 Error(s), 10 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.9.0.pack
+                ARM.CMSIS.5.9.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.6.0
+   * Component: Startup Version: 1.2.2
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_Target_1
+  D:/Keil/App/Pack/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+  D:/Keil/App/Pack/ARM/CMSIS/5.9.0/Device/ARM/ARMCM0/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.6.0
+
+   * Component: ARM::Device:Startup:1.2.2
+      Source file:   Device/ARM/ARMCM0/Source/system_ARMCM0.c
+      Source file:   Device/ARM/ARMCM0/Source/ARM/startup_ARMCM0.s
+      Include file:  Device/ARM/ARMCM0/Include/ARMCM0.h
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
